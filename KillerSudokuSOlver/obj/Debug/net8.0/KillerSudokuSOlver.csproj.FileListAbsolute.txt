@@ -1,0 +1,14 @@
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\bin\Debug\net8.0\KillerSudokuSOlver.exe
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\bin\Debug\net8.0\KillerSudokuSOlver.deps.json
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\bin\Debug\net8.0\KillerSudokuSOlver.runtimeconfig.json
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\bin\Debug\net8.0\KillerSudokuSOlver.dll
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\bin\Debug\net8.0\KillerSudokuSOlver.pdb
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.GeneratedMSBuildEditorConfig.editorconfig
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.AssemblyInfoInputs.cache
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.AssemblyInfo.cs
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.csproj.CoreCompileInputs.cache
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.dll
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\refint\KillerSudokuSOlver.dll
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.pdb
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\KillerSudokuSOlver.genruntimeconfig.cache
+E:\repos\KillerSudokuSOlver\KillerSudokuSOlver\obj\Debug\net8.0\ref\KillerSudokuSOlver.dll
